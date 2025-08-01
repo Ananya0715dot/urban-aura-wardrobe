@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Aura Wardrobe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fefefe;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 100px;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0.5rem 0;
+    }
+
+    .tagline {
+      font-style: italic;
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about, .founder, .products {
+      margin-bottom: 3rem;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .founder-info {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .founder-info img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #333;
+    }
+
+    .founder-info div {
+      flex: 1;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .products-grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .products-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #111;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://i.postimg.cc/wB5t9xRn/Chat-GPT-Image-Aug-1-2025-08-51-45-PM.png" alt="Urban Aura Logo" />
+    <h1>Urban Aura Wardrobe</h1>
+    <p class="tagline">Redefining fashion since 2022</p>
+  </header>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      Urban Aura Wardrobe, located in the heart of Lajpat Nagar, Delhi, is a boutique born out of a passion for fashion and individuality. Founded in 2022 by Meera Gupta, our mission is to provide unique, elegant, and trendy outfits that reflect the urban woman's confidence and charm. We curate timeless pieces that blend tradition with modern aesthetics.
+    </p>
+  </section>
+
+  <section class="founder">
+    <h2>Meet the Founder</h2>
+    <div class="founder-info">
+      <img src="https://i.postimg.cc/jS3W53M4/photo-2025-08-01-20-57-06.jpg" alt="Meera Gupta" />
+      <div>
+        <h3>Meera Gupta</h3>
+        <p>
+          Founder & CEO of Urban Aura Wardrobe. With a vision to create a boutique that stands for elegance, originality, and self-expression, Meera launched this venture to bring style to every wardrobe.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Our Collection</h2>
+    <div class="products-grid">
+      <img src="https://i.postimg.cc/VLBnYRyK/Eyes-For-Fashion-couture-2024-couture.jpg" alt="Product 1" />
+      <img src="https://i.postimg.cc/yNNFpSbv/3712904d-57af-4422-a68e-d40931cf2038.jpg" alt="Product 2" />
+      <img src="https://i.postimg.cc/QxLJNCFd/98c7db9a-cdaa-439b-8282-90ed871dbd08.jpg" alt="Product 3" />
+      <img src="https://i.postimg.cc/N0NxQxH3/Penteadeira-Camarim-60-Modelos-Fotos-e-Passo-a-Passo-DIY.jpg" alt="Product 4" />
+    </div>
+  </section>
+
+  <footer>
+    <p>Urban Aura Wardrobe &copy; 2022 - All rights reserved. | Lajpat Nagar, Delhi</p>
+  </footer>
+
+</body>
+</html>
